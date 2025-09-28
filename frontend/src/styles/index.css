@@ -1,0 +1,7 @@
+/* src/styles/index.css
+Explanation:
+- Imports Tailwind layers so we can use utility classes in JSX.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
